@@ -5,7 +5,7 @@
 * Activation, variant persistence, and the started reports remain native SAP
 * checks.
 
-TYPES ty_params TYPE STANDARD TABLE OF rsparams WITH EMPTY KEY.
+TYPES ty_params TYPE STANDARD TABLE OF rsparams WITH DEFAULT KEY.
 
 FORM collect_current_selection CHANGING ct_params TYPE ty_params.
   CLEAR ct_params.
