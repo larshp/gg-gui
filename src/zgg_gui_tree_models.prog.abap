@@ -105,7 +105,7 @@ FORM show_simple_model.
         EXPORTING node_selection_mode = 1
                   hide_selection      = abap_false.
       lo_simple->add_nodes( lt_nodes ).
-      lo_simple->create_tree_control( parent = go_host ).
+      lo_simple->create_tree_control( go_host ).
       lo_simple->expand_node( 'ROOT' ).
       go_model = lo_simple.
       gv_active_model = lv_class.
@@ -152,7 +152,7 @@ FORM show_list_model.
                   hierarchy_header    = ls_header.
       lo_list->add_nodes( lt_nodes ).
       lo_list->add_items( lt_items ).
-      lo_list->create_tree_control( parent = go_host ).
+      lo_list->create_tree_control( go_host ).
       lo_list->expand_node( 'ROOT' ).
       go_model = lo_list.
       gv_active_model = lv_class.
@@ -209,7 +209,7 @@ FORM show_column_model.
                              header_text = 'State' ).
       lo_column->add_nodes( lt_nodes ).
       lo_column->add_items( lt_items ).
-      lo_column->create_tree_control( parent = go_host ).
+      lo_column->create_tree_control( go_host ).
       lo_column->expand_node( 'ROOT' ).
       go_model = lo_column.
       gv_active_model = lv_class.
